@@ -1,0 +1,5 @@
+<pre><code>
+host edison
+  HostName edison.local
+  User root
+</code></pre>
