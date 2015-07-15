@@ -6,7 +6,7 @@
 * [Hackster](https://www.hackster.io/intel-edison)
 * [Seeed Studio](http://www.seeedstudio.com/recipe/index.php?m=Home&controller=Recipe&action=productDetail&id=7)
 * [Build Your Own Face-Recognition System](http://makezine.com/projects/make-43/photographic-memory/)
-* [At Sparkfun](https://www.sparkfun.com/search/results?term=edison)
+* [@Sparkfun](https://www.sparkfun.com/search/results?term=edison)
 
 **News**
 * [How the Internet of Things will enable ‘smart buildings’](http://goo.gl/r5uLj5)
