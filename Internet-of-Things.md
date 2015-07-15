@@ -10,3 +10,4 @@
 **News**
 * [How the Internet of Things will enable ‘smart buildings’](http://goo.gl/r5uLj5)
 * [The Internet of Things will save lives, time and treasure](http://www.scientificcomputing.com/articles/2015/07/if-these-walls-could-talk-internet-things-will-save-lives-time-and-treasure)
+* [IEEE Spectrum](http://spectrum.ieee.org/tag/Internet%20of%20Things/?media=all&offset=0&sortby=desc)
