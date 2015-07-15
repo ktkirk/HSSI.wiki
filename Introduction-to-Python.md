@@ -3,3 +3,4 @@
 * [The Python Tutorial](https://docs.python.org/3.4/tutorial/)
 * [Non-Programmer's Tutorial for Python 3](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3)
 * [Effective Computation in Physics](http://physics.codes/)
+* [Python Subreddit](https://www.reddit.com/r/Python/)
