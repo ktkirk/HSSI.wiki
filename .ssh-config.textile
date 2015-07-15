@@ -1,5 +1,7 @@
+Add to .ssh/config
 <pre><code>
 host edison
-  HostName edison.local
+  StrictHostKeyChecking no
+  HostName 192.168.2.15
   User root
 </code></pre>
