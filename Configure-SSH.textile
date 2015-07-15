@@ -1,4 +1,4 @@
-Add to ~/.ssh/config
+Add to ~/.ssh/config on laptop
 <pre><code>
 host edison
   StrictHostKeyChecking no
