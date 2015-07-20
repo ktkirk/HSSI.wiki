@@ -6,6 +6,7 @@
 * [matplotlib](http://matplotlib.org/)
 
 **Online**
+* [Try Jupyter](http://try.jupyter.org/)
 * [SageMathCloud™](https://cloud.sagemath.com/)
 * [Wakari](http://continuum.io/wakari)
 
