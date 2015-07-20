@@ -9,3 +9,13 @@
 Online
 * [SageMathCloud™](https://cloud.sagemath.com/)
 * [Wakari](http://continuum.io/wakari)
+
+
+To install on laptop
+* sudo apt-get install python3-scipy python3-matplotlib ipython3-notebook
+
+To run on laptop
+* ipython3 notebook
+
+Try from my laptop
+* http://nb20473.local:8888/
