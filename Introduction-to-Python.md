@@ -2,6 +2,7 @@
 * [Python for Non-Programmers](https://wiki.python.org/moin/BeginnersGuide/NonProgrammers)
 * [The Python Tutorial](https://docs.python.org/3.4/tutorial/)
 * [Non-Programmer's Tutorial for Python 3](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3)
+* [Introducing IPython Notebook](https://opentechschool.github.io/python-data-intro/core/notebook.html)
 * [Effective Computation in Physics](http://physics.codes/)
 * [Python Tools All Data Scientists Should Know How to Use](http://goo.gl/j9rSTE)
 * [Python Subreddit](https://www.reddit.com/r/Python/)
