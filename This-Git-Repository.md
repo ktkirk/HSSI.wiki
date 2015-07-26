@@ -5,5 +5,6 @@ $ sudo apt-get install git
 $ git clone https://github.com/ktkirk/HSSI.git
 
 ### Copy to edison
-$ cd HSSI
+$ cd HSSI<br>
 $ scp -r grovekit edison:.
+
