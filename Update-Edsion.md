@@ -3,7 +3,7 @@ $ cd HSSI<br>
 $ git pull <br>
 $ scp grovekit/Makefile edsion:grovekit/.
 
-### On the Edison
+### On the Edison  (ssh edison)
 **Check WiFi is working**<br>
 $ ifconfig wlan0<br>
 $ configure_edison --wifi <br>
