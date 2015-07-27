@@ -10,5 +10,7 @@ $ configure_edison --wifi <br>
 Pick arlguest network<br>
 
 $ cd grovekit <BR>
-$ make update-upm
+$ make update-upm <br>
+
+$ python led.py
  
