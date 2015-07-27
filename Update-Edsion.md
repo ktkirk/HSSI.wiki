@@ -4,6 +4,10 @@ $ git pull <br>
 $ scp grovekit/Makefile edsion:grovekit/.
 
 ### On the Edison
+**Check WiFi is working**<br>
+$ ifconfig wlan0<br>
+$ configure_edison --wifi <br>
+Pick arlguest network<br>
 
 $ cd grovekit <BR>
 $ make update-upm
