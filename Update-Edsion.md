@@ -6,9 +6,9 @@ $ scp grovekit/Makefile edsion:grovekit/.
 ### On the Edison  (ssh edison)
 **Check WiFi is working**<br>
 $ ifconfig wlan0 | grep inet.addr <br> 
-If no Internet address numbers then run next line <br>
+_If no Internet address numbers then run next line_ <br>
 $ configure_edison --wifi <br>
-Pick arlguest network<br>
+_Pick arlguest network_<br>
 
 $ cd grovekit <BR>
 $ make clean <br>
