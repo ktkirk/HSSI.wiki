@@ -5,3 +5,7 @@ host edison
   HostName 192.168.2.15
   User root
 </code></pre>
+
+### Add laptop SSH Key to Edison
+$ ssh-keygen -q -N ""
+$ ssh-copy-id edison
