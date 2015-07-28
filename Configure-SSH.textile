@@ -9,3 +9,10 @@ host edison
 Add laptop SSH Key to Edison
 $ ssh-keygen -q -N ""
 $ ssh-copy-id edison
+
+
+Login into Edison board
+$ ssh edison
+
+Copy file to Edison board
+$ scp file edison:.
