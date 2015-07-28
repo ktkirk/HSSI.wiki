@@ -6,6 +6,6 @@ host edison
   User root
 </code></pre>
 
-### Add laptop SSH Key to Edison
+Add laptop SSH Key to Edison
 $ ssh-keygen -q -N ""
 $ ssh-copy-id edison
