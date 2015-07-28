@@ -4,3 +4,4 @@ Welcome to the HSSI wiki!
 * [An Introduction to the Intel Edison for IoT Developers](http://goo.gl/54LPpq)
 * [Grove Indoor Environment Kit for Edison](http://www.seeedstudio.com/wiki/Grove_Indoor_Environment_Kit_for_Edison)
 * [UPM Python Documentation](http://iotdk.intel.com/docs/master/upm/python/)
+* [Analog vs. Digital](https://learn.sparkfun.com/tutorials/analog-vs-digital)
