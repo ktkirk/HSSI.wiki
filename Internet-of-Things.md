@@ -1,6 +1,7 @@
 **Videos**
 * [What is the Internet of Things?](https://youtu.be/_AlcRoqS65E)
 * [The Dawn of the IoT Experience Era](https://youtu.be/q1pKLVX3V-A)
+* [Five Greatest TED Talks on IoT](https://dzone.com/articles/5-greatest-ted-talks-on-iot)
 
 [Phant.io](http://Phant.io) is a modular node.js based data logging tool for collecting data from the [Internet of Things](http://en.wikipedia.org/wiki/Internet_of_Things). It is the open source software that powers [data.sparkfun.com](http://data.sparkfun.com), and is actively maintained by SparkFun Electronics.
 
